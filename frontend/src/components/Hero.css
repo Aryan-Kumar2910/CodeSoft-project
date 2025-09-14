@@ -1,0 +1,106 @@
+/* Hero.css */
+.hero {
+  padding: 56px 0;
+  background: linear-gradient(90deg, #f6fbf6 0%, #ffffff 100%);
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;         /* vertical centering between text & image */
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+/* Left text block with left margin */
+.hero-left {
+  flex: 1 1 420px;
+  margin-left: 40px;    /* <-- requested left margin */
+  min-width: 260px;
+}
+
+/* Headline and subtitle */
+.hero-left h1 {
+  color: var(--primary);
+  font-size: 2.1rem;
+  line-height: 1.04;
+  margin: 0 0 12px;
+  font-weight: 800;
+}
+
+.hero-left .subtitle {
+  color: #556;
+  font-size: 1.02rem;
+  margin: 0 0 18px;
+  max-width: 620px;
+}
+
+/* CTA row: search input + button */
+.hero-cta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.hero-search {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  width: 420px;
+  max-width: 60%;
+  min-width: 160px;
+  box-shadow: inset 0 1px 0 rgba(0,0,0,0.02);
+  font-size: 0.95rem;
+}
+
+/* style for the shop button specific to hero (keeps same .btn look) */
+.hero-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+}
+
+/* Right visual card */
+.hero-right {
+  flex: 1 1 520px;
+  display: flex;
+  justify-content: center;
+  min-width: 260px;
+}
+
+.hero-card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 40px rgba(16,24,40,0.08);
+  transition: transform .25s ease;
+  max-width: 720px;
+  width: 100%;
+}
+
+.hero-card img {
+  width: 100%;
+  max-width: 550px;   /* ⬅️ shrink the max size */
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+
+/* Hover a tiny lift on the card */
+.hero-card:hover { transform: translateY(-6px); }
+
+/* Responsive: stack on small screens */
+@media (max-width: 920px) {
+  .hero-inner { flex-direction: column-reverse; align-items: center; gap: 18px; }
+  .hero-left { margin-left: 0; text-align: center; padding: 0 12px; }
+  .hero-search { width: 100%; max-width: 520px; }
+  .hero-right { width: 100%; padding: 0 12px; }
+  .hero-card { width: 100%; }
+}

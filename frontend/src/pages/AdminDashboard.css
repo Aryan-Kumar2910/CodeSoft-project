@@ -1,0 +1,18 @@
+/* AdminDashboard.css */
+.admin-page .admin-header{ display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; }
+.admin-grid{ display:grid; grid-template-columns: repeat(3,1fr); gap:18px; }
+.admin-card{ background:#fff; border-radius:10px; overflow:hidden; display:flex; gap:12px; padding:12px; box-shadow:0 8px 18px rgba(16,24,40,0.06); }
+.admin-card .thumb{ width:160px; height:110px; overflow:hidden; border-radius:8px; flex:0 0 160px; }
+.admin-card .thumb img{ width:100%; height:100%; object-fit:cover; display:block; }
+.admin-card .meta{ flex:1; display:flex; flex-direction:column; gap:6px; }
+.admin-card .title{ font-weight:700; }
+.admin-card .cat{ color:#666; font-size:0.9rem; }
+.admin-card .price{ color:var(--primary); font-weight:800; }
+.admin-card .actions{ margin-top:auto; display:flex; gap:8px; }
+
+.admin-form-modal{ position:fixed; inset:0; background:rgba(0,0,0,0.45); display:flex; align-items:center; justify-content:center; z-index:120; padding:20px; }
+.admin-form-sheet{ width:760px; max-width:100%; background:#fff; border-radius:12px; padding:18px; position:relative; }
+.admin-form-sheet .close{ position:absolute; right:12px; top:12px; background:transparent; border:none; font-size:18px; cursor:pointer; }
+.admin-product-form label{ display:block; margin-top:10px; font-size:0.95rem; color:#333; }
+.admin-product-form input, .admin-product-form textarea{ width:100%; padding:10px; border-radius:8px; border:1px solid #eee; margin-top:6px; }
+.admin-product-form textarea{ resize:vertical; }

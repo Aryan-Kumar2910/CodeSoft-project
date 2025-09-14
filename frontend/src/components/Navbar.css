@@ -1,0 +1,102 @@
+.nav { 
+  background:transparent; 
+  backdrop-filter: blur(6px); 
+  position:sticky; 
+  top:0; 
+  z-index:50; 
+  padding:12px 0; 
+}
+
+.nav-inner { 
+  display:flex; 
+  align-items:center; 
+  justify-content:space-between; 
+  gap:12px; 
+}
+
+.brand-link { 
+  display:flex; 
+  align-items:center; 
+  gap:10px; 
+  text-decoration:none; 
+  color:var(--primary); 
+}
+
+.logo-circle { 
+  width:44px; 
+  height:44px; 
+  border-radius:10px; 
+  background:var(--primary); 
+  color:#fff; 
+  display:flex; 
+  align-items:center; 
+  justify-content:center; 
+  font-weight:700; 
+  font-size:18px; 
+}
+
+.brand-text { 
+  font-weight:800; 
+  font-size:1.125rem; 
+}
+
+.nav-links a { 
+  margin:0 8px; 
+  text-decoration:none; 
+  color:#444; 
+  padding:8px 10px; 
+  border-radius:6px; 
+  transition:all .18s ease; 
+}
+
+.nav-links a:hover { 
+  background:var(--muted); 
+  color:var(--primary); 
+  transform:translateY(-2px); 
+}
+
+.nav-actions { 
+  display:flex; 
+  gap:12px; 
+  align-items:center; 
+}
+
+.cart-link { 
+  color:var(--primary); 
+  font-weight:600; 
+  text-decoration:none; 
+}
+
+.nav-user { 
+  color:#666; 
+  font-size:0.95rem; 
+}
+
+/* style for navbar buttons */
+.nav-actions .btn.small {
+  font-size:0.85rem;
+  padding:6px 12px;
+  border-radius:6px;
+  transition: all 0.18s ease;
+}
+
+.nav-actions .btn.small:hover {
+  transform: translateY(-2px);
+  opacity:0.9;
+}
+
+@media (max-width:720px) { 
+  .nav-links { display:none } 
+}
+
+/* special case: Logout button */
+.nav-actions .btn.small.logout {
+  background: #666;
+  color: #fff;
+}
+
+.nav-actions .btn.small.logout:hover {
+  background: #444;
+  opacity: 1;
+}
+

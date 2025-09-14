@@ -1,0 +1,6 @@
+.site-footer{ background:#fff; padding:28px 0; margin-top:32px; border-top:1px solid #eee; }
+.footer-inner{ display:flex; gap:24px; justify-content:space-between; }
+.footer-inner h4{ color:var(--primary); margin-bottom:8px; }
+.footer-inner ul{ list-style:none; padding:0; margin:0; }
+.footer-inner li{ color:#666; margin-bottom:6px; font-size:0.95rem; }
+@media (max-width:700px){ .footer-inner{ flex-direction:column; gap:12px; } }
